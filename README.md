@@ -36,8 +36,6 @@ To create a **real-time trading simulator** that:
 ---
 
 ## WebSocket Implementation
-**WebSocket Endpoint:**
-wss://ws.gomarket-cpp.goquant.io/ws/l2-orderbook/okx/BTC-USDT-SWAP
 
 
 **Sample Response:**
